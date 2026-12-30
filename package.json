@@ -1,7 +1,6 @@
 {
   "name": "@fairblock/confidential-ai",
   "version": "0.1.0",
-  "private": true,
   "description": "End-to-end encrypted chat completions for the OpenAI SDK",
   "keywords": [
     "confidential-ai",
