@@ -1,0 +1,50 @@
+{
+  "name": "@fairblock/confidential-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "End-to-end encrypted chat completions for the OpenAI SDK",
+  "keywords": [
+    "confidential-ai",
+    "end-to-end-encryption",
+    "tee",
+    "attestation",
+    "openai"
+  ],
+  "homepage": "https://docs.fairblock.network/ai/api/overview",
+  "author": "Fairblock",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20.3"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@noble/hashes": "1.8.0",
+    "@phala/dcap-qvl": "0.7.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "openai": "^7.82.1",
+    "typescript": "5.6",
+    "vitest": "^2.1.9"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fairblock/confidential-ai-sdk.git"
+  }
+}
